@@ -3,4 +3,5 @@ num2 = float(input(">> "))
 
 var = ['+', '-', '*', '/']
 
+print('hello')
 
