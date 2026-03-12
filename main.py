@@ -3,5 +3,8 @@ num2 = float(input(">> "))
 
 var = ['+', '-', '*', '/']
 
-print('hello')
+
+for x in range(len(var)):
+    print(f"{x + 1} - {var[x]}")
+oper1 = int(input(">> "))
 
